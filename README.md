@@ -29,5 +29,7 @@ Open in browser:
 
 http://localhost:8501
 
+Demo:https://v-expense-tracker.streamlit.app/
+
 Vittal  
 MS Ramaiah Institute of Technology
